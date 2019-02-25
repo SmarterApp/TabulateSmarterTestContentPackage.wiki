@@ -17,7 +17,7 @@ Report of stimulus content. Stimulus content is contained in the *Stimuli* folde
 |ASL|returns **MP4** if ASL video is in the folder *and* the \<AccessibilityTagsASLLanguage\> element value is **Y** in the metadata.xml file. Otherwise, returns blank.|MP4|
 |BrailleType|returns the braille type found in the \<BrailleType\> element in the metadata.xml file along with the number of braille files per braille type that is contained in the folder. If the number of braille files cannot be determined, 'UNEXPECTED' is returned as the suffix|BRF_EBAE2_UEB4|
 |Translation|returns **spa** if ESN content exists in the stim xml file *and* the \<Language\> value is spa in the metadata.xml file |spa|
-|Glossary|list of translated glossaries contained in the wordlist. The list is the first initial of the translation.||
+|Glossary|list of translated glossaries contained in the wordlist. The list is the first initial of the translation.E = english, A = arabic, B = burmese, C = cantonese, F = tagal, K = korean, M = mandarin, P = punjabi, R = russian, S = spanish, U = ukraninain, V = vietnamese, I = illustration|EABCFKMPRSUVI|
 |Media|list of non-attachment media file types found in the folder|M4A;OGG;VTT|
 |Size|total size of the folder contents in bytes|5153257|
 |WordCount|word count of the content found in the \<stem\> element. Whitespace, hypen, slash and stand alone punctuation marks are ignored as words|203|
