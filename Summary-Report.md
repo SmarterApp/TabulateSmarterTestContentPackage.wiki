@@ -1,3 +1,3 @@
-### Summary Report Description
+### Summary Report
 
 ### Summary Report Contents
