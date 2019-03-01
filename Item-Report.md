@@ -2,9 +2,9 @@
 
 ### Item Report Contents
 
-|Field|Descption|Sample|
-|Folder|||
-|BankKey|||
+|Field|Description|Sample|
+|Folder|Folder where the item is located|SBAC...|
+|BankKey| | |
 |ItemId|||
 |ItemType|||
 |Version|||
