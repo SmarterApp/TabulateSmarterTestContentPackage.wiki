@@ -3,6 +3,7 @@
 ### Item Report Contents
 
 |Field|Description|Sample|
+|---|---|---|
 |Folder|Folder where the item is located|SBAC...|
 |BankKey| | |
 |ItemId|||
