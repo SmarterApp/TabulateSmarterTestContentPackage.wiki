@@ -1,4 +1,8 @@
 ### Item Report
+Report of item content in a csv file. Item content is contained in the *Items* folder, which is a peer to the *Stimuli* folder in the content package zip file.
+
+
+
 
 ### Item Report Contents
 
