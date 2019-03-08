@@ -1,5 +1,5 @@
 ### Stimulus Report
-Report of stimulus content. Stimulus content is contained in the *Stimuli* folder, which is a peer to the *Items* folder in the content package zip file.
+Report of stimulus content in a csv file. Stimulus content is contained in the *Stimuli* folder, which is a peer to the *Items* folder in the content package zip file.
 
 
 
