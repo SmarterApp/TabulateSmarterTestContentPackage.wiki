@@ -1,6 +1,6 @@
 ### Error Report
 
-Report of content errors. List of error messages located 
+Report of content errors. List of error messages located [here.](https://github.com/SmarterApp/TabulateSmarterTestContentPackage/wiki/Error-Messages)
 
 ### Error Report Contents
 
