@@ -1,6 +1,6 @@
 ### Error Report
 
-Report of content errors. List of error messages located [here]
+Report of content errors. List of error messages located 
 
 ### Error Report Contents
 
