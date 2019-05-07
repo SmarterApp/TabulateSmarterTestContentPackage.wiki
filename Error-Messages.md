@@ -39,7 +39,7 @@
 |Current validation target has identifier {it.ItemId}, but attachment {filename} designates its target as {matches[0].Groups[2].Value}||
 |Current validation target has illegal language designation {matches[0].Groups[3].Value} in filename {filename}. 'enu' is the only valid language target for Braille attachments||
 |Current validation target has invalid extension {matches[0].Groups[6].Value} in attachment filename {filename}. Extension must either be 'brf' or 'prn'||
-|Current validation target has unknown Braille type designation {matches[0].Groups[4].Value} in attachment filename {filename}. Braille type designation must be in set: [{validTypes.Aggregate((x, y) => $"{x}/|{y}||
+|Current validation target has unknown Braille type designation {matches[0].Groups[4].Value} in attachment filename {filename}. Braille type designation must be in set: [{validTypes.Aggregate((x, y) => $"{x}\|{y}||
 |Current validation target has unknown extension designation {matches[0].Groups[5].Value} in attachment filename {filename}. Extension must either be 'transcript' or blank||
 |Current validation target is a {type}, but attachment {filename} designates its target as {matches[0].Groups[1].Value}||
 |Current validation target's Braille type designation {matches[0].Groups[4].Value} in attachment filename {filename} does not match element subtype designation {subtype.Split('_').First()}||
@@ -145,7 +145,7 @@
 |Missing subject in item attributes (itm_item_subject).||
 |Missing subject in item metadata.||
 |More than one Braille file type extension present in attachment list||
-|More than one Braille file type extension present in attachment list [{fileTypes.Aggregate((x,y) => $"{x}|{y}")}]||
+|More than one Braille file type extension present in attachment list [{fileTypes.Aggregate((x,y) => $"{x}\|{y}")}]||
 |Multiple attachments of same type and subtype.||
 |Multiple items with the same ID.||
 |No PrimaryStandard found for StandardPublication.||
@@ -178,7 +178,7 @@
 |Target has not been specified.||
 |Target must not be empty.||
 |Target suffix indicates a different grade from item attribute.||
-|There is a mismatch between the incidence of the glossary term '{x}' within a formal glossary element '{terms[x]}' and the incidence of the same term within the text of the CData element [{wordMatches.Aggregate((y, z) => $"'{y}'|'{z}'")}]||
+|There is a mismatch between the incidence of the glossary term '{x}' within a formal glossary element '{terms[x]}' and the incidence of the same term within the text of the CData element [{wordMatches.Aggregate((y, z) => $"'{y}'\|'{z}'")}]||
 |Translated glossary entry lacks audio.||
 |Tutorial id missing from item.||
 |Tutorial metadata file not found.||
