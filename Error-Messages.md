@@ -1,3 +1,12 @@
+### Error Message in files
+|File|Number of Messages|
+|--|--|
+|Tabulator.cs|134|
+|ItemStandardExtractor.cs|11|
+|AslVideoValidator.cs|6|
+|CDataValidator.cs|10|
+|TabWordList.cs|25|
+
 ### Error Messages
 
 |File|Category|Severity|Message|
