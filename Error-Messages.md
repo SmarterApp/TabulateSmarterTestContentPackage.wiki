@@ -179,22 +179,22 @@
 |TabWordList.cs|Wordlist|Benign|Wordlist is not referenced by any item.|Word list 'item' is in the directory but not referenced by an item|
 |TabWordList.cs|Wordlist|Severe|Wordlist file id mismatch.|Word list 'item' id does not match the same word list 'id' in the item it references|
 |TabWordList.cs|Wordlist|Severe|Wordlist has multiple terms with the same index.|In the word list xml, there are duplicate index attribute values of the keyword element|
-|TabWordList.cs|Wordlist|Benign|Wordlist term is not referenced by item.||
-|TabWordList.cs|Wordlist|Degraded|Wordlist attachment filename indicates wordlist ID mismatch.||
-|TabWordList.cs|Wordlist|Degraded|Wordlist audio filename indicates attachment language mismatch.||
-|TabWordList.cs|Wordlist|Degraded|Illustration glossary entry does not include image.||
-|TabWordList.cs|Wordlist|Degraded|Translated glossary entry lacks audio.||
-|TabWordList.cs|Wordlist|Degraded|Burmese translated glossary uses Zawgyi characters, should be Unicode.||
-|TabWordList.cs|Wordlist|Tolerable|Wordlist term does not include all expected translations.||
-|TabWordList.cs|Wordlist|Benign|Item references non-existent wordlist term.||
-|TabWordList.cs|Wordlist|Degraded|Item text does not match wordlist term.||
-|TabWordList.cs|Wordlist|Benign|Unreferenced wordlist attachment file.||
-|TabWordList.cs|Wordlist|Severe|Wordlist attachment not found.||
-|TabWordList.cs|Wordlist|Degraded|Wordlist audio filename differs in capitalization (will fail on certain platforms).||
-|TabWordList.cs|Wordlist|Benign|Wordlist attachment not found. Benign because corresponding term is not referenced.||
-|TabWordList.cs|Wordlist|Benign|Wordlist attachment filename differs in capitalization. Benign because corresponding term is not referenced.||
-|TabWordList.cs|Wordlist|Severe|Two different wordlist terms reference the same attachment.||
-|TabWordList.cs|Wordlist|Severe|Same wordlist attachment used for different languages or types.||
-|TabWordList.cs|Wordlist|Degraded|Audio Glossary file is not in expected format.||
+|TabWordList.cs|Wordlist|Benign|Wordlist term is not referenced by item.|Term is not tagged in the item|
+|TabWordList.cs|Wordlist|Degraded|Wordlist attachment filename indicates wordlist ID mismatch.|In the filename of an attached file to the word list term, the word list ID is part of the file name. This error indicates a mismatch in the ID value.|
+|TabWordList.cs|Wordlist|Degraded|Wordlist audio filename indicates attachment language mismatch.|In the filename of an attached audio file to the word list term, the language is part of the file name. This error indicates a mismatch in the language value.|
+|TabWordList.cs|Wordlist|Degraded|Illustration glossary entry does not include image.|The illustration glossary term does not have an image attachment.|
+|TabWordList.cs|Wordlist|Degraded|Translated glossary entry lacks audio.|The term does not have an audio attachment.|
+|TabWordList.cs|Wordlist|Degraded|Burmese translated glossary uses Zawgyi characters, should be Unicode.|The Burmese character set is incorrect.|
+|TabWordList.cs|Wordlist|Tolerable|Wordlist term does not include all expected translations.|A word list term is missing expected translation or illustration.|
+|TabWordList.cs|Wordlist|Benign|Item references non-existent wordlist term.|Item has a tagged term that is not in the word list.|
+|TabWordList.cs|Wordlist|Degraded|Item text does not match wordlist term.|Item has a tagged term that does not match exactly the word list term. This includes casing (ie: 'Enter' != 'enter')|
+|TabWordList.cs|Wordlist|Benign|Unreferenced wordlist attachment file.|A file in the word list 'item' folder is not referenced in the word list xml.|
+|TabWordList.cs|Wordlist|Severe|Wordlist attachment not found.|A word list file referenced in the xml is missing from the folder.|
+|TabWordList.cs|Wordlist|Degraded|Wordlist audio filename differs in capitalization (will fail on certain platforms).|Audio filename and reference in xml difference in capitalization.|
+|TabWordList.cs|Wordlist|Benign|Wordlist attachment not found. Benign because corresponding term is not referenced.|Word list term file attachment not found, but OK because the term is not referenced in the item xml.|
+|TabWordList.cs|Wordlist|Benign|Wordlist attachment filename differs in capitalization. Benign because corresponding term is not referenced.|Filename and reference in xml differs in capitalization, but OK because the term is not referenced in the item xml.|
+|TabWordList.cs|Wordlist|Severe|Two different wordlist terms reference the same attachment.|Multiple term reference the same file attachment.|
+|TabWordList.cs|Wordlist|Severe|Same wordlist attachment used for different languages or types.|The same attachment file used for different languages or types.|
+|TabWordList.cs|Wordlist|Degraded|Audio Glossary file is not in expected format.|Audio glossary is malformed.|
 
 
