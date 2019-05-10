@@ -145,6 +145,7 @@
 |Tabulator.cs|Manifest|Benign|Item does not appear in the manifest.||
 |Tabulator.cs|Manifest|Benign|Resource does not appear in the manifest.||
 |Tabulator.cs|Manifest|Benign|Manifest does not express resource dependency.||
+|Tabulator.cs|Manifest|Tolerable|Major version number inconsistent between item and metadata.||
 |ItemStandardExtractor.cs|Metadata|Tolerable|Invalid grade attribute.||
 |ItemStandardExtractor.cs|Metadata|Tolerable|No PrimaryStandard found for StandardPublication.||
 |ItemStandardExtractor.cs|Metadata|Tolerable|Found more than one PrimaryStandard.||
@@ -162,6 +163,11 @@
 |AslVideoValidator.cs|Item|Severe|ASL video filename indicates item, but base folder is a stim||
 |AslVideoValidator.cs|Item|Severe|ASL video filename indicates stim, but base folder is a item||
 |AslVideoValidator.cs|Item|Degraded|ASL video length doesn't correlate with text length; possible mismatch.||
+|AslVideoValidator.cs|Item|Degraded|ASL video file name missing from the item attachment 'file' attribute.||
+|AslVideoValidator.cs|Item|Degraded|ASL video files are missing from the attachment source list.||
+|AslVideoValidator.cs|Item|Degraded|ASL video files must have 2 file references.||
+|AslVideoValidator.cs|Item|Degraded|ASL video file name attribute value not found in source element.||
+|AslVideoValidator.cs|Item|Degraded|ASL video file is missing.||
 |CDataValidator.cs|Item|Degraded|Item content has element that may interfere with {interferesWith}.||
 |CDataValidator.cs|Item|Degraded|Item content has attribute that may interfere with {interferesWith}.||
 |CDataValidator.cs|Item|Degraded|Item content has style property that may interfere with color contrast.||
