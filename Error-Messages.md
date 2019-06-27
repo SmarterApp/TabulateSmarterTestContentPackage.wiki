@@ -68,9 +68,9 @@
 |Tabulator.cs|Metadata|Tolerable|Item stimulus ID is not an integer.||
 |Tabulator.cs|Item|Severe|Item stimulus not found.||
 |Tabulator.cs|Item|Severe|PT Item missing associated passage ID (stm_pass_id).||
-|Tabulator.cs|Metadata|Degraded|Metadata for PT item is missing <PtSequence> element.||
+|Tabulator.cs|Metadata|Degraded|Metadata for PT item is missing \<PtSequence\> element.||
 |Tabulator.cs|Metadata|Degraded|Metadata <PtSequence> is not an integer.||
-|Tabulator.cs|Metadata|Benign|Metadata for PT item is missing <PtWritingType> element.||
+|Tabulator.cs|Metadata|Benign|Metadata for PT item is missing \<PtWritingType\> element.||
 |Tabulator.cs|Metadata|Benign|PtWritingType metadata has invalid value.||
 |Tabulator.cs|Metadata|Benign|Capitalization error in PtWritingType metadata.||
 |Tabulator.cs|Item|Severe|Tutorial not found.||
